@@ -20,7 +20,7 @@ class ProductResource extends JsonResource
             'description' => $this->description,
             'price' => (float) $this->price,
             'old_price' => $this->old_price ? (float) $this->old_price : null,
-            'image' => $this->image ? asset('storage/products/' . basename($this->image)) : null,
+            'image' => $this->image ? asset('images/products/' . basename($this->image)) : null,
             'is_featured' => (bool) $this->is_featured,
             'rating' => (float) $this->rating,
             'stock_quantity' => $this->stock_quantity,
